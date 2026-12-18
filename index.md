@@ -47,7 +47,7 @@ title: Miljö- och energikunskap 1
 | 48    | [[2.9 Lagrade energikällor]]                       | 150-171       |
 | 49    | [[Förberedelse inför prov 2]]                      |               |
 | 50    | Prov 2 (torsdag)                                   |               |
-| 51    | En obekväm sanning                                 |               |
+| 51    | Don't Look Up                                      |               |
 
 ## Del 3 - Förberedelse inför fördjupning
 
@@ -59,7 +59,8 @@ title: Miljö- och energikunskap 1
 | 5     | [[3.2 Vatten]]                       | [[3.2 Vatten#Uppgifter]]                       |
 | 6     | [[3.3 Dokumentärprojekt]]            |                                                |
 | 7     | SPORTLOV                             |                                                |
-| 8     |                                      |                                                |
+| 8     | [[3.3 Dokumentärprojekt]]            |                                                |
+| 9     | [[3.3 Dokumentärprojekt]]            |                                                |
 
 ## Del 4 - Fördjupande projekt
 
